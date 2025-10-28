@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+        //crie um array
+        l = new Array(6);
+        // entrando com dados no vetor
+        l[0] = 20;
+        l[1] = 40;
+        l[2] = 15;
+        l[3] = 12;
+        l[4] = 97;
+        l[5] = 75;
+    //imprimir os valores do array
+    for (let i = 0; i < 6; i++) {
+      document.writeln("índicice "+ i + "=" +l[i]+"<br>"); 
+
+    }
+    //ordenando lista
+    document.writeln("-----ORDENAÇÃO-----")
+    num = l.sort();
+    for (let i = 0; i < 6; i++) {
+        document.writeln("índice"+ i +"<br>");
+   
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=script, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //declaração de variaveis
+        var contador;
+        //inicializando
+        contador = 0;
+
+
+        aluno = new Array();
+        nota1 = new Array();
+        nota2 = new Array();
+        media = new Array();
+        situacao = new Array();
+
+        var quantidade = parseFloat(prompt("quantos alunos serão cadastrados"));
+
+        while (contador < quantidade) {
+            aluno[contador] = prompt("entre com o nome" (contador +1 )+" °do aluno");
+            nota1[contador] = prompt("nota 1 deve ser 0 e 10");
+            nota2[contador] = prompt("nota 2 deve ser 0 e 10");
+            media[contador] = (parseFloat(nota1[contador]) + parseFloat(nota2[contador])) / 2;
+            if (media[contador] >= 7) {
+                situacao[contador] = "aprovado";
+            } else if (media[contador] >= 5) {
+                situacao[contador] = "recuperação";
+            } else {
+                situacao[contador] = "reprovado";
+            }
+            contador++;
+        }
+        for (let i = 0; i < contador; i++) {
+            document.writeln("<br>nome " + aluno[i]);
+            document.writeln("<br>nota1 " + nota1[i]);
+            ocument.writeln("<br>nota2 " + nota2[i]);
+            document.writeln("<br>media " + media[i]);
+            document.writeln("<br>situação " + situacao[i]);
+            document.writeln("<br>------------------")
+        }
+
+
+    </script>
+</body>
+
+</html>
